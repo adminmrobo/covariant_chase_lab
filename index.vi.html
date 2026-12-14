@@ -882,7 +882,7 @@ var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){
 function addMod(el,fn){mods.push({el:el,fn:fn});if(io)io.observe(el);else vis.add(el)}
 
 /* ① 레이더 */
-var O1=[.66,.52],PAD=[.12,.88],SPD=.42;
+var O1=[.08,.86],PAD=[.30,.90],SPD=.42;
 var S1={mode:'bot',aim:-25,st:'ready',m:null,trail:[],fly:[1.12,.22],t:0,geo:null,stats:{bot:[0,0],doc:[0,0]}};
 function stat1(){var s=S1.stats;$('st1').textContent='Phương pháp AbaBot trúng đích '+s.bot[0]+'/'+s.bot[1]+' · Phương pháp Tiến sĩ trúng đích '+s.doc[0]+'/'+s.doc[1]}
 function launch1(){var a=S1.aim*D,vx=Math.cos(a),vy=Math.sin(a),dx=PAD[0]-O1[0],dy=PAD[1]-O1[1],r=Math.hypot(dx,dy),rx=dx/r,ry=dy/r;S1.m={x:PAD[0],y:PAD[1],vx:vx,vy:vy,vr:vx*rx+vy*ry,vt:-vx*ry+vy*rx,th0:Math.atan2(dy,dx)};S1.trail=[];S1.t=0;S1.st='fly';S1.stats[S1.mode][1]++;msg('msg1','Đang bay…');stat1()}
