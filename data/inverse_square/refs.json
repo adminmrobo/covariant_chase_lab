@@ -1,0 +1,210 @@
+[
+ {
+  "id": "usafa-radar",
+  "type": "webpage",
+  "title": "Reading — The Radar Range Equation",
+  "author": [
+   {
+    "literal": "US Air Force Academy ECE 495"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/usafa-radar",
+   "role": "primary",
+   "supports": [
+    "lab:claim/radar-r4"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "웹 검색으로 원문과 대조 (2026-12-19)",
+   "checkedSource": "web"
+  },
+  "URL": "https://usafa-ece.github.io/ece-495-ew/block01/L03_RadarRangeEquation_Reading.html"
+ },
+ {
+  "id": "tub-radar",
+  "type": "webpage",
+  "title": "The Radar Equation",
+  "author": [
+   {
+    "literal": "TU Berlin, Radio Frequency Imaging"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2025
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/tub-radar",
+   "role": "primary",
+   "supports": [
+    "lab:claim/radar-16x"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "웹 검색으로 원문과 대조 (2026-12-19)",
+   "checkedSource": "web"
+  },
+  "URL": "https://platform.commit.tu-berlin.de/en/book/rfi/chapter/ch09/section/s01"
+ },
+ {
+  "id": "meschede2011",
+  "type": "article-journal",
+  "title": "Antipodal focusing of seismic waves due to large meteorite impacts on Earth",
+  "author": [
+   {
+    "family": "Meschede",
+    "given": "M. A."
+   },
+   {
+    "family": "Myhrvold",
+    "given": "C. L."
+   },
+   {
+    "family": "Tromp",
+    "given": "J."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2011
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/meschede2011",
+   "role": "primary",
+   "supports": [
+    "lab:claim/antipode-lens"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": true
+   },
+   "checkedBy": "웹 검색으로 원문과 대조 (2026-12-19)",
+   "checkedSource": "web"
+  },
+  "DOI": "10.1111/j.1365-246X.2011.05170.x",
+  "container-title": "Geophysical Journal International"
+ },
+ {
+  "id": "retailleau2014",
+  "type": "article-journal",
+  "title": "Antipodal focusing of seismic waves observed with the USArray",
+  "author": [
+   {
+    "family": "Retailleau",
+    "given": "L."
+   },
+   {
+    "family": "Shapiro",
+    "given": "N. M."
+   },
+   {
+    "family": "Guilbert",
+    "given": "J."
+   },
+   {
+    "family": "Campillo",
+    "given": "M."
+   },
+   {
+    "family": "Roux",
+    "given": "P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2014
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/retailleau2014",
+   "role": "primary",
+   "supports": [
+    "lab:claim/antipode-observed"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": true
+   },
+   "checkedBy": "웹 검색으로 원문과 대조 (2026-12-19)",
+   "checkedSource": "web"
+  },
+  "DOI": "10.1093/gji/ggu309",
+  "container-title": "Geophysical Journal International"
+ },
+ {
+  "id": "bccampus-isl",
+  "type": "webpage",
+  "title": "10 Inverse Square Law",
+  "author": [
+   {
+    "literal": "BCcampus, Basic Lighting for Electricians Level 2"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2022
+    ]
+   ]
+  },
+  "lab": {
+   "work": "lab:work/bccampus-isl",
+   "role": "primary",
+   "supports": [
+    "lab:concept/illuminance"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "웹 검색으로 원문과 대조 (2026-12-19)",
+   "checkedSource": "web"
+  },
+  "URL": "https://pressbooks.bccampus.ca/basiclightingforelectricianslevel2/chapter/inverse-square-law/"
+ }
+]

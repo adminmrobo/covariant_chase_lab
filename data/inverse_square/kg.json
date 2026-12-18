@@ -1,0 +1,858 @@
+{
+ "version": "1.0",
+ "page": "A2_inverse_square",
+ "nodes": [
+  {
+   "id": "lab:concept/inverse-square-law",
+   "type": "Concept",
+   "label": {
+    "ko": "역제곱 법칙",
+    "en": "Inverse-square law"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#spread",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "한 점에서 고르게 퍼지는 양의 세기가 거리의 제곱에 반비례하는 규칙."
+   }
+  },
+  {
+   "id": "lab:concept/sphere-surface-area",
+   "type": "Concept",
+   "label": {
+    "ko": "구의 겉넓이 4πr²",
+    "en": "Surface area of a sphere"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#map",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "반지름 r인 공의 겉넓이. 반지름이 2배면 4배."
+   }
+  },
+  {
+   "id": "lab:concept/intensity",
+   "type": "Concept",
+   "label": {
+    "ko": "세기(단위 넓이당 양)",
+    "en": "Intensity"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#spread",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "1제곱미터에 오는 양. 내보낸 양 ÷ 퍼진 넓이."
+   }
+  },
+  {
+   "id": "lab:concept/point-source",
+   "type": "Concept",
+   "label": {
+    "ko": "점 신호원",
+    "en": "Point source"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#spread",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "크기를 무시할 수 있는 한 점에서 신호가 나온다는 가정."
+   }
+  },
+  {
+   "id": "lab:concept/illuminance",
+   "type": "Concept",
+   "label": {
+    "ko": "조도",
+    "en": "Illuminance"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#spread",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "면에 닿는 빛의 밝기. 광도 기준 E = I ÷ r²."
+   },
+   "source": [
+    {
+     "ref": "bccampus-isl",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:concept/coulomb-law",
+   "type": "Concept",
+   "label": {
+    "ko": "전기 힘(쿨롱 법칙)",
+    "en": "Coulomb's law"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#spread",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:concept/newton-gravity",
+   "type": "Concept",
+   "label": {
+    "ko": "만유인력",
+    "en": "Newton's law of gravitation"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#spread",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:method/radar-range-equation",
+   "type": "Method",
+   "label": {
+    "ko": "레이더 거리 방정식",
+    "en": "Radar range equation"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#radar",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "레이더가 받는 세기가 거리의 네제곱에 반비례한다는 식."
+   },
+   "source": [
+    {
+     "ref": "usafa-radar",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:concept/two-way-spreading",
+   "type": "Concept",
+   "label": {
+    "ko": "왕복 퍼짐(1/r⁴)",
+    "en": "Two-way spreading"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#radar",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "갈 때와 올 때 두 번 1/r²로 퍼져 1/r⁴이 되는 것."
+   }
+  },
+  {
+   "id": "lab:concept/detection-range",
+   "type": "Concept",
+   "label": {
+    "ko": "탐지 거리",
+    "en": "Detection range"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#radar",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:concept/circle-on-sphere",
+   "type": "Concept",
+   "label": {
+    "ko": "구면 위 원의 둘레 2πR·sin(d/R)",
+    "en": "Circumference of a geodesic circle on a sphere"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#curved",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "지표면 거리 d만큼 떨어진 점들이 이루는 원의 둘레."
+   }
+  },
+  {
+   "id": "lab:concept/gaussian-curvature",
+   "type": "Concept",
+   "label": {
+    "ko": "곡률(둥근 면)",
+    "en": "Gaussian curvature"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#curved",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "둥근 면에서는 원 둘레가 평평할 때보다 작아지는 성질."
+   }
+  },
+  {
+   "id": "lab:concept/antipodal-focusing",
+   "type": "Concept",
+   "label": {
+    "ko": "정반대 지점 모임",
+    "en": "Antipodal focusing"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#curved",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "definition": {
+    "ko": "둥근 지구 표면을 따라 퍼진 파동이 출발점의 정반대 지점에 다시 모이는 현상."
+   },
+   "source": [
+    {
+     "ref": "meschede2011",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:concept/surface-wave",
+   "type": "Concept",
+   "label": {
+    "ko": "표면파",
+    "en": "Seismic surface wave"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#curved",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:claim/radar-r4",
+   "type": "Claim",
+   "label": {
+    "ko": "레이더 받는 세기는 1/r⁴ (갈 때 1/r², 올 때 1/r²)",
+    "en": "Radar received power ∝ 1/R⁴"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#radar",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "source": [
+    {
+     "ref": "usafa-radar",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/radar-16x",
+   "type": "Claim",
+   "label": {
+    "ko": "탐지 거리 2배에는 출력 16배 필요",
+    "en": "Doubling range needs 16× power"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#radar",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "source": [
+    {
+     "ref": "tub-radar",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/antipode-lens",
+   "type": "Claim",
+   "label": {
+    "ko": "둥근 지구는 지진파를 정반대 지점에 모은다",
+    "en": "Earth focuses seismic waves at the antipode"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#curved",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "source": [
+    {
+     "ref": "meschede2011",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/antipode-observed",
+   "type": "Claim",
+   "label": {
+    "ko": "관측에서도 정반대 지점의 지진파 모임이 확인됨",
+    "en": "Antipodal focusing observed with USArray"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#curved",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "source": [
+    {
+     "ref": "retailleau2014",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "lab:limitation/isl-conditions",
+   "type": "Limitation",
+   "label": {
+    "ko": "점 신호원·고른 퍼짐·흡수 없음이 아니면 1/r²이 아님",
+    "en": "Inverse-square assumptions"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#spread",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:limitation/perfect-sphere",
+   "type": "Limitation",
+   "label": {
+    "ko": "지구를 완전한 공으로 단순화",
+    "en": "Perfect-sphere simplification"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#curved",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:sim/a2-radar",
+   "type": "Simulation",
+   "label": {
+    "ko": "게임 1 레이더 탐지 거리",
+    "en": "Radar detection game"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#radar",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:sim/a2-globe",
+   "type": "Simulation",
+   "label": {
+    "ko": "게임 2 지구 표면 둘레 재기",
+    "en": "Circle-on-globe game"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#curved",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:quiz/a2-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "거리 3배의 밝기",
+    "en": "Brightness at 3× distance"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:quiz/a2-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "레이더 거리 2배의 세기",
+    "en": "Radar return at 2× distance"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#quiz",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:question/curved-space-isl",
+   "type": "Question",
+   "label": {
+    "ko": "우리가 사는 3차원 공간이 휘어 있다면 역제곱 법칙은 어떻게 바뀔까",
+    "en": "How would curvature of space change the inverse-square law"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#curved",
+   "level": 4,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ]
+  },
+  {
+   "id": "lab:work/usafa-radar",
+   "type": "Work",
+   "label": {
+    "ko": "Reading — The Radar Range Equation",
+    "en": "Reading — The Radar Range Equation"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/tub-radar",
+   "type": "Work",
+   "label": {
+    "ko": "The Radar Equation (TU Berlin)",
+    "en": "The Radar Equation (TU Berlin)"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/meschede2011",
+   "type": "Work",
+   "label": {
+    "ko": "Antipodal focusing of seismic waves due to large meteorite impacts on Earth",
+    "en": "Antipodal focusing of seismic waves due to large meteorite impacts on Earth"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/retailleau2014",
+   "type": "Work",
+   "label": {
+    "ko": "Antipodal focusing of seismic waves observed with the USArray",
+    "en": "Antipodal focusing of seismic waves observed with the USArray"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  },
+  {
+   "id": "lab:work/bccampus-isl",
+   "type": "Work",
+   "label": {
+    "ko": "10 Inverse Square Law (BCcampus)",
+    "en": "10 Inverse Square Law (BCcampus)"
+   },
+   "page": "A2_inverse_square",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "match": []
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/sphere-surface-area",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/inverse-square-law",
+   "anchor": "#map",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/intensity",
+   "p": "lab:partOf",
+   "o": "lab:concept/inverse-square-law",
+   "anchor": "#spread",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/inverse-square-law",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/isl-conditions",
+   "anchor": "#spread",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/point-source",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/inverse-square-law",
+   "anchor": "#spread",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/illuminance",
+   "p": "lab:broader",
+   "o": "lab:concept/inverse-square-law",
+   "anchor": "#spread",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/coulomb-law",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/inverse-square-law",
+   "anchor": "#spread",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/newton-gravity",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/inverse-square-law",
+   "anchor": "#spread",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/inverse-square-law",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/radar-range-equation",
+   "anchor": "#radar",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/two-way-spreading",
+   "p": "lab:partOf",
+   "o": "lab:method/radar-range-equation",
+   "anchor": "#radar",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/radar-range-equation",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/detection-range",
+   "anchor": "#radar",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/radar-r4",
+   "p": "lab:supports",
+   "o": "lab:method/radar-range-equation",
+   "anchor": "#radar",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/radar-16x",
+   "p": "lab:supports",
+   "o": "lab:concept/detection-range",
+   "anchor": "#radar",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:sim/a2-radar",
+   "p": "lab:demonstratedBy",
+   "o": "lab:concept/two-way-spreading",
+   "anchor": "#radar",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/gaussian-curvature",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/circle-on-sphere",
+   "anchor": "#curved",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/circle-on-sphere",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/inverse-square-law",
+   "anchor": "#curved",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/circle-on-sphere",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/antipodal-focusing",
+   "anchor": "#curved",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/surface-wave",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/antipodal-focusing",
+   "anchor": "#curved",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/antipode-lens",
+   "p": "lab:supports",
+   "o": "lab:concept/antipodal-focusing",
+   "anchor": "#curved",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/antipode-observed",
+   "p": "lab:supports",
+   "o": "lab:concept/antipodal-focusing",
+   "anchor": "#curved",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/circle-on-sphere",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/perfect-sphere",
+   "anchor": "#curved",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:sim/a2-globe",
+   "p": "lab:demonstratedBy",
+   "o": "lab:concept/circle-on-sphere",
+   "anchor": "#curved",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/a2-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/inverse-square-law",
+   "anchor": "#quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/a2-2",
+   "p": "lab:assesses",
+   "o": "lab:concept/two-way-spreading",
+   "anchor": "#quiz",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/gaussian-curvature",
+   "p": "lab:raises",
+   "o": "lab:question/curved-space-isl",
+   "anchor": "#curved",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/radar-r4",
+   "p": "lab:assertedIn",
+   "o": "lab:work/usafa-radar",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/radar-16x",
+   "p": "lab:assertedIn",
+   "o": "lab:work/tub-radar",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/antipode-lens",
+   "p": "lab:assertedIn",
+   "o": "lab:work/meschede2011",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/antipode-observed",
+   "p": "lab:assertedIn",
+   "o": "lab:work/retailleau2014",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/illuminance",
+   "p": "lab:assertedIn",
+   "o": "lab:work/bccampus-isl",
+   "anchor": "#export",
+   "confidence": "high"
+  }
+ ]
+}
