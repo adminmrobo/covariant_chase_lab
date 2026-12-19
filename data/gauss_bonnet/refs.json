@@ -1,0 +1,154 @@
+[
+ {
+  "id": "gauss1828",
+  "type": "article-journal",
+  "title": "Disquisitiones generales circa superficies curvas",
+  "author": [
+   {
+    "family": "Gauss",
+    "given": "Carl Friedrich"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1828
+    ]
+   ]
+  },
+  "container-title": "Commentationes Societatis Regiae Scientiarum Gottingensis Recentiores",
+  "volume": "6",
+  "lab": {
+   "work": "lab:work/gauss1828",
+   "role": "background",
+   "supports": [
+    "lab:claim/theorema-egregium"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성 시 서지 정보 기입 — 원문 대조 필요 (2026-12-19)",
+   "checkedSource": "author"
+  }
+ },
+ {
+  "id": "bonnet1848",
+  "type": "article-journal",
+  "title": "Mémoire sur la théorie générale des surfaces",
+  "author": [
+   {
+    "family": "Bonnet",
+    "given": "Ossian"
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1848
+    ]
+   ]
+  },
+  "container-title": "Journal de l'École Polytechnique",
+  "volume": "19",
+  "page": "1-146",
+  "lab": {
+   "work": "lab:work/bonnet1848",
+   "role": "primary",
+   "supports": [
+    "lab:method/gauss-bonnet"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성 시 서지 정보 기입 — 원문 대조 필요 (2026-12-19)",
+   "checkedSource": "author"
+  }
+ },
+ {
+  "id": "docarmo2016",
+  "type": "book",
+  "title": "Differential Geometry of Curves and Surfaces (2nd ed.)",
+  "author": [
+   {
+    "family": "do Carmo",
+    "given": "Manfredo P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2016
+    ]
+   ]
+  },
+  "publisher": "Dover Publications",
+  "lab": {
+   "work": "lab:work/docarmo2016",
+   "role": "primary",
+   "supports": [
+    "lab:concept/holonomy"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성 시 서지 정보 기입 — 원문 대조 필요 (2026-12-19)",
+   "checkedSource": "author"
+  }
+ },
+ {
+  "id": "snyder1987",
+  "type": "report",
+  "title": "Map Projections — A Working Manual",
+  "author": [
+   {
+    "family": "Snyder",
+    "given": "John P."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     1987
+    ]
+   ]
+  },
+  "publisher": "U.S. Geological Survey",
+  "collection-title": "Professional Paper 1395",
+  "lab": {
+   "work": "lab:work/snyder1987",
+   "role": "background",
+   "supports": [
+    "lab:claim/map-distortion"
+   ],
+   "locs": [],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": false,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성 시 서지 정보 기입 — 원문 대조 필요 (2026-12-19)",
+   "checkedSource": "author"
+  }
+ }
+]

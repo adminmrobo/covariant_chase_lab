@@ -1,0 +1,537 @@
+{
+ "version": "1.0",
+ "page": "A3_gauss_bonnet",
+ "nodes": [
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:concept/angle-sum",
+   "type": "Concept",
+   "label": {
+    "ko": "삼각형 세 각의 합",
+    "en": "Angle sum of a triangle"
+   },
+   "anchor": "#worlds",
+   "definition": {
+    "ko": "평면에서는 180°, 공에서는 더 크고, 말안장에서는 더 작다."
+   }
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:concept/angle-excess",
+   "type": "Concept",
+   "label": {
+    "ko": "넘친 각(구면 초과)",
+    "en": "Angular excess"
+   },
+   "anchor": "#law",
+   "definition": {
+    "ko": "세 각의 합에서 180°(π)를 뺀 값."
+   }
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:concept/gaussian-curvature",
+   "type": "Concept",
+   "label": {
+    "ko": "가우스 곡률 K",
+    "en": "Gaussian curvature"
+   },
+   "anchor": "#worlds",
+   "definition": {
+    "ko": "면이 휜 정도. 반지름 R인 공이면 1 ÷ R²."
+   }
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:method/gauss-bonnet",
+   "type": "Method",
+   "label": {
+    "ko": "가우스–보네 식 (삼각형)",
+    "en": "Gauss–Bonnet formula for geodesic triangles"
+   },
+   "anchor": "#law",
+   "definition": {
+    "ko": "α + β + γ − π = ∬ K dA. 넘친 각은 안에 든 곡률의 합."
+   },
+   "source": [
+    {
+     "ref": "bonnet1848",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:concept/geodesic-triangle",
+   "type": "Concept",
+   "label": {
+    "ko": "측지선 삼각형",
+    "en": "Geodesic triangle"
+   },
+   "anchor": "#worlds",
+   "definition": {
+    "ko": "세 변이 그 면의 '곧은 선'(측지선)인 삼각형."
+   }
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "mentioned",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:concept/parallel-postulate",
+   "type": "Concept",
+   "label": {
+    "ko": "평행선 공리",
+    "en": "Parallel postulate"
+   },
+   "anchor": "#worlds",
+   "definition": {
+    "ko": "평면에서는 한 점을 지나는 평행선이 딱 하나."
+   }
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:concept/holonomy",
+   "type": "Concept",
+   "label": {
+    "ko": "한 바퀴 회전(홀로노미)",
+    "en": "Holonomy of parallel transport"
+   },
+   "anchor": "#arrow",
+   "definition": {
+    "ko": "화살표를 닫힌 길로 평행이동했을 때 돌아간 각. 넘친 각과 같다."
+   },
+   "source": [
+    {
+     "ref": "docarmo2016",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:concept/hyperbolic-plane",
+   "type": "Concept",
+   "label": {
+    "ko": "말안장 면(음의 곡률)",
+    "en": "Negatively curved (hyperbolic) surface"
+   },
+   "anchor": "#saddle",
+   "definition": {
+    "ko": "K < 0. 세 각의 합이 180°보다 작다."
+   }
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:claim/theorema-egregium",
+   "type": "Claim",
+   "label": {
+    "ko": "곡률은 면 위에서 잰 길이·각도만으로 알 수 있다",
+    "en": "Curvature is intrinsic (Theorema Egregium)"
+   },
+   "anchor": "#law",
+   "source": [
+    {
+     "ref": "gauss1828",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:claim/survey-excess",
+   "type": "Claim",
+   "label": {
+    "ko": "지구에서 약 197 km²마다 각의 합이 1초각 늘어난다",
+    "en": "About 1 arcsecond of excess per ~197 km² on Earth"
+   },
+   "anchor": "#law"
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:claim/map-distortion",
+   "type": "Claim",
+   "label": {
+    "ko": "둥근 지구를 평평한 지도로 옮기면 어딘가 왜곡된다",
+    "en": "Every flat map of the globe distorts"
+   },
+   "anchor": "#sum",
+   "source": [
+    {
+     "ref": "snyder1987",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:limitation/perfect-sphere-gb",
+   "type": "Limitation",
+   "label": {
+    "ko": "지구를 완전한 공으로 단순화",
+    "en": "Perfect-sphere simplification"
+   },
+   "anchor": "#law"
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:sim/gb-globe",
+   "type": "Simulation",
+   "label": {
+    "ko": "게임 지구본 위 삼각형과 화살표",
+    "en": "Triangle-and-arrow globe game"
+   },
+   "anchor": "#arrow"
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:quiz/gb-1",
+   "type": "QuizItem",
+   "label": {
+    "ko": "세 각이 90°인 삼각형",
+    "en": "Triangle with three right angles"
+   },
+   "anchor": "#quiz"
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:quiz/gb-2",
+   "type": "QuizItem",
+   "label": {
+    "ko": "넘친 각으로 넓이 구하기",
+    "en": "Area from excess"
+   },
+   "anchor": "#quiz"
+  },
+  {
+   "page": "A3_gauss_bonnet",
+   "level": 4,
+   "status": "known",
+   "confidence": "medium",
+   "coverage": "mentioned",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "geom",
+    "math"
+   ],
+   "id": "lab:question/space-curvature",
+   "type": "Question",
+   "label": {
+    "ko": "우주 공간 자체의 곡률은 삼각형으로 잴 수 있을까",
+    "en": "Can triangles measure the curvature of space itself"
+   },
+   "anchor": "#sum"
+  },
+  {
+   "id": "lab:work/gauss1828",
+   "type": "Work",
+   "label": {
+    "ko": "Disquisitiones generales circa superficies curvas",
+    "en": "Disquisitiones generales circa superficies curvas"
+   },
+   "page": "A3_gauss_bonnet",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained"
+  },
+  {
+   "id": "lab:work/bonnet1848",
+   "type": "Work",
+   "label": {
+    "ko": "Mémoire sur la théorie générale des surfaces",
+    "en": "Mémoire sur la théorie générale des surfaces"
+   },
+   "page": "A3_gauss_bonnet",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained"
+  },
+  {
+   "id": "lab:work/docarmo2016",
+   "type": "Work",
+   "label": {
+    "ko": "Differential Geometry of Curves and Surfaces (2nd ed.)",
+    "en": "Differential Geometry of Curves and Surfaces (2nd ed.)"
+   },
+   "page": "A3_gauss_bonnet",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained"
+  },
+  {
+   "id": "lab:work/snyder1987",
+   "type": "Work",
+   "label": {
+    "ko": "Map Projections — A Working Manual",
+    "en": "Map Projections — A Working Manual"
+   },
+   "page": "A3_gauss_bonnet",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained"
+  }
+ ],
+ "edges": [
+  {
+   "s": "lab:concept/gaussian-curvature",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/gauss-bonnet",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/angle-excess",
+   "p": "lab:partOf",
+   "o": "lab:method/gauss-bonnet",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/angle-sum",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/angle-excess",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/geodesic-triangle",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:method/gauss-bonnet",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/parallel-postulate",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/angle-sum",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/holonomy",
+   "p": "lab:relatedTo",
+   "o": "lab:method/gauss-bonnet",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/hyperbolic-plane",
+   "p": "lab:contrastsWith",
+   "o": "lab:concept/gaussian-curvature",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/theorema-egregium",
+   "p": "lab:supports",
+   "o": "lab:concept/gaussian-curvature",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/survey-excess",
+   "p": "lab:supports",
+   "o": "lab:concept/angle-excess",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/map-distortion",
+   "p": "lab:relatedTo",
+   "o": "lab:concept/gaussian-curvature",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:method/gauss-bonnet",
+   "p": "lab:hasLimitation",
+   "o": "lab:limitation/perfect-sphere-gb",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:sim/gb-globe",
+   "p": "lab:demonstratedBy",
+   "o": "lab:concept/holonomy",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/gb-1",
+   "p": "lab:assesses",
+   "o": "lab:concept/angle-sum",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:quiz/gb-2",
+   "p": "lab:assesses",
+   "o": "lab:method/gauss-bonnet",
+   "anchor": "#law",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/gaussian-curvature",
+   "p": "lab:raises",
+   "o": "lab:question/space-curvature",
+   "anchor": "#law",
+   "confidence": "high"
+  }
+ ]
+}

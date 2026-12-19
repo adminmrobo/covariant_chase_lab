@@ -1,0 +1,39 @@
+{
+ "title": "부록 · 세 각의 합이 180°가 아닐 때 — 가우스–보네와 화살표 한 바퀴",
+ "number": "A3",
+ "series": "주판봇의 초파리 추적 대작전",
+ "about": [
+  "lab:method/gauss-bonnet",
+  "lab:concept/angle-excess",
+  "lab:concept/holonomy",
+  "lab:concept/gaussian-curvature"
+ ],
+ "basedOn": [
+  "bonnet1848",
+  "docarmo2016"
+ ],
+ "educationalLevel": "입문",
+ "creator": [
+  {
+   "name": "안상선",
+   "role": "author"
+  }
+ ],
+ "contributor": [
+  {
+   "name": "AI 보조 제작",
+   "role": "assistant"
+  }
+ ],
+ "date": "2026-12-19",
+ "version": "1.0",
+ "language": [
+  "ko"
+ ],
+ "license": "",
+ "url": "https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.html",
+ "registry": "KG_00_registry 0.2",
+ "learningResourceType": "interactive explainer",
+ "seeAlso": "https://adminmrobo.github.io/covariant_chase_lab/",
+ "suggestedCitation": "안상선 (2026). 부록 · 세 각의 합이 180°가 아닐 때 — 가우스–보네와 화살표 한 바퀴. 주판봇의 초파리 추적 대작전 A3, v1.0."
+}

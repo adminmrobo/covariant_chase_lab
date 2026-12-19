@@ -25,6 +25,7 @@
 - 부록: [practice/index.html](https://adminmrobo.github.io/covariant_chase_lab/practice/) — 마지막 장 · 실전 연습장. 단계마다 가상 현장 대시보드 게임(관제탑 레이더실 · 회전 작업대 공장 · 항법 컴퓨터 · 측량 회사 · 항공 노선 기획), 미션 3개씩
 - 부록: [practice/typhoon.html](https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.html) — 태풍 진로는 왜 맞히기 어려울까(다섯 가지 까닭, 일본기상청 평균 오차) + 예보 게임 2종: 지구 태풍 예보 센터, 헬게이트 난이도 행성 태풍(화성·목성·토성·해왕성), 기상 인공지능(GraphCast·Pangu-Weather·GenCast·AIFS), 확인 퀴즈, 지식 색인·꾸러미
 - 부록: [practice/inverse_square.html](https://adminmrobo.github.io/covariant_chase_lab/practice/inverse_square.html) — 멀어질수록 신호는 얼마나 약해질까(역제곱 법칙, 레이더 왕복 1/r⁴, 둥근 지구 표면의 둘레와 정반대 지점 모임). 레이더 탐지 거리 게임 + 지구 표면 둘레 재기 게임 (한국어판)
+- 부록: [practice/gauss_bonnet.html](https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.html) — 세 각의 합이 180°가 아닐 때 — 가우스–보네와 화살표 한 바퀴
 
 ## 언어
 
@@ -77,6 +78,7 @@ A lab commentary in which AbaBot, teased by a fruit fly, learns **covariant diff
 - Part 2: [part2/index.html](https://adminmrobo.github.io/covariant_chase_lab/part2/) — "Chase drones and gimbal lock". ① three angles (Euler angles) ② gimbal lock ③ the space of rotations and geodesics (slerp) ④ quaternions and the double cover ⑤ geometric control, and a somersault chase showdown.
 - Appendix: [practice/index.html](https://adminmrobo.github.io/covariant_chase_lab/practice/) — final chapter · practice room. For each stage, a simulated field dashboard game (control-tower radar room · rotating workbench factory · navigation computer · surveying company · flight route planning), with three missions each
 - Appendix: [practice/typhoon.html](https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.en.html) — Why are typhoon tracks hard to predict? (five reasons, JMA average errors) + two forecasting games: the Earth typhoon forecast center and the hell-gate difficulty planetary typhoon (Mars · Jupiter · Saturn · Neptune), AI weather models (GraphCast · Pangu-Weather · GenCast · AIFS), check quiz, knowledge index and bundle
+- Appendix: [practice/gauss_bonnet.html](https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.en.html) — When a triangle's angles don't add up to 180° — Gauss–Bonnet and an arrow carried once around
 
 ## Language
 
@@ -128,6 +130,7 @@ Character art: adminmrobo/fruitfly-lab-expressions — character settings and ar
 - 第2篇：[part2/index.html](https://adminmrobo.github.io/covariant_chase_lab/part2/) — 「追踪无人机与万向节锁」。① 三个角度（欧拉角）② 万向节锁 ③ 旋转空间与测地线（slerp）④ 四元数与双重覆盖 ⑤ 几何控制，以及空中翻转追逐对决。
 - 附录：[practice/index.html](https://adminmrobo.github.io/covariant_chase_lab/practice/) — 最后一章 · 实战练习场。每阶段有虚拟现场仪表盘游戏（管制塔雷达室 · 旋转工作台工厂 · 导航计算机 · 测量公司 · 航线规划），每个任务3个
 - 附录：[practice/typhoon.html](https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.zh.html) — 台风路径为何难以预报（五个原因，日本气象厅平均误差）+ 预报游戏2种：地球台风预报中心、地狱难度行星台风（火星·木星·土星·海王星）、气象人工智能（GraphCast·Pangu-Weather·GenCast·AIFS）、确认测验、知识索引与工具包
+- 附录: [practice/gauss_bonnet.html](https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.zh.html) — 当三角形内角和不是180° — 高斯–博内与绕行一圈的箭头
 
 ## 语言
 
@@ -179,6 +182,7 @@ Character art: adminmrobo/fruitfly-lab-expressions — character settings and ar
 - 2編: [part2/index.html](https://adminmrobo.github.io/covariant_chase_lab/part2/) — 「追跡ドローンとジンバルロック」。① 三つの角度（オイラー角） ② ジンバルロック ③ 回転の空間と測地線（slerp） ④ クォータニオンと二重被覆 ⑤ 幾何学的制御、そして宙返り追跡の対決。
 - 付録: [practice/index.html](https://adminmrobo.github.io/covariant_chase_lab/practice/) — 最後の章 · 実践演習場。段階ごとに仮想の現場ダッシュボードゲーム（管制塔のレーダー室・回転作業台の工場・航法コンピュータ・測量会社・航空路の企画）、ミッション各3つ
 - 付録: [practice/typhoon.html](https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.ja.html) — 台風の進路はなぜ当てにくいのか（五つのわけ、気象庁の平均誤差）＋予報ゲーム2種：地球の台風予報センター、ヘルゲート難易度の惑星台風（火星・木星・土星・海王星）、気象AI（GraphCast・Pangu-Weather・GenCast・AIFS）、確認クイズ、知識索引・パッケージ
+- 付録: [practice/gauss_bonnet.html](https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.ja.html) — 三つの角の和が180°にならないとき — ガウス–ボネと一周する矢印
 
 ## 言語
 
@@ -230,6 +234,7 @@ Meva pashshasidan masxara qilingan AbaBot yopishqoq raketa yasab, **kovariant di
 - 2-qism: [part2/index.html](https://adminmrobo.github.io/covariant_chase_lab/part2/) — «Ta’qib dronlari va gimbal qulfi». ① uch burchak (Eyler burchaklari) ② gimbal qulfi ③ aylanishlar fazosi va geodezik chiziq (slerp) ④ kvaternionlar va ikki qavatli qoplama ⑤ geometrik boshqaruv, hamda havodagi takla bellashuvi.
 - Ilova: [practice/index.html](https://adminmrobo.github.io/covariant_chase_lab/practice/) — oxirgi bob · amaliy mashg‘ulot xonasi. Har bosqichda virtual dashboard o‘yini (nazorat minorasi radar xonasi · aylanish stoli zavodi · navigatsiya kompyuteri · geodeziya kompaniyasi · avialiniya rejalashtiruvi), har biri 3 ta topshiriq
 - Ilova: [practice/typhoon.html](https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.uz.html) — tayfun yo‘nalishi nega qiyin topiladi (besh sabab, Yaponiya meteorologiya agentligi o‘rtacha xatosi) + prognoz o‘yinlari 2 ta: Yer tayfun prognoz markazi, Do‘zax darvozasi qiyinlik darajasidagi sayyora tayfuni (Mars·Yupiter·Saturn·Neptun), sun’iy intellekt ob-havo (GraphCast·Pangu-Weather·GenCast·AIFS), tekshiruv savollari, bilimlar indeksi va to‘plam
+- Ilova: [practice/gauss_bonnet.html](https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.uz.html) — Uchburchak burchaklari yigʻindisi 180° boʻlmaganda — Gauss–Bonne va bir aylana yurgan strelka
 
 ## Til
 
@@ -281,6 +286,7 @@ Qahramon rasmlari: adminmrobo/fruitfly-lab-expressions — qahramon sozlamalari 
 - 2-я часть: [part2/index.html](https://adminmrobo.github.io/covariant_chase_lab/part2/) — «Дрон-преследователь и карданный замок». ① три угла (углы Эйлера) ② карданный замок ③ пространство вращений и геодезическая (slerp) ④ кватернионы и двойное накрытие ⑤ геометрическое управление и поединок погони со сальто.
 - Приложение: [practice/index.html](https://adminmrobo.github.io/covariant_chase_lab/practice/) — последняя глава · практический полигон. В каждом шаге игра-панель в виртуальной ситуации (диспетчерская радара · фабрика поворотных столов · навигационный компьютер · геодезическая фирма · планирование авиалиний), по 3 миссии
 - Приложение: [practice/typhoon.html](https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.ru.html) — почему траекторию тайфуна трудно предсказать (пять причин, средние ошибки JMA) + две игры прогноза: Центр прогноза тайфунов на Земле и тайфуны на адской планете (Марс, Юпитер, Сатурн, Нептун), ИИ-прогноз (GraphCast · Pangu-Weather · GenCast · AIFS), контрольный вопрос, указатель знаний и набор материалов
+- Приложение: [practice/gauss_bonnet.html](https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.ru.html) — Когда сумма углов треугольника не 180° — Гаусс–Бонне и стрелка, обнесённая по кругу
 
 ## Язык
 
@@ -332,6 +338,7 @@ Bài thuyết minh phòng thí nghiệm về việc AbaBot bị ruồi giấm tr
 - Phần 2: [part2/index.html](https://adminmrobo.github.io/covariant_chase_lab/part2/) — 「Drone truy đuổi và khóa Gimbal」. ① Ba góc (góc Euler) ② Khóa Gimbal ③ Không gian các phép quay và đường trắc địa (slerp) ④ Quaternion và nắp kép ⑤ Điều khiển hình học, cùng đối đầu truy đuổi lộn nhào trên không.
 - Phụ lục: [practice/index.html](https://adminmrobo.github.io/covariant_chase_lab/practice/) — Chương cuối · Phòng luyện tập thực chiến. Mỗi bước có trò chơi bảng điều khiển hiện trường ảo (phòng radar trạm kiểm soát · xưởng bàn quay · máy tính hàng hải · công ty khảo sát · lập tuyến bay), mỗi nơi 3 nhiệm vụ
 - Phụ lục: [practice/typhoon.html](https://adminmrobo.github.io/covariant_chase_lab/practice/typhoon.vi.html) — Vì sao khó dự báo đường đi bão (năm nguyên nhân, sai số trung bình Cơ quan Khí tượng Nhật Bản) + hai trò chơi dự báo: Trung tâm dự báo bão Trái Đất, và bão hành tinh độ khó Cổng địa ngục (Hỏa tinh·Mộc tinh·Thổ tinh·Hải vương tinh), AI thời tiết (GraphCast·Pangu-Weather·GenCast·AIFS), câu đố kiểm tra, chỉ mục tri thức, bộ tài liệu
+- Phụ lục: [practice/gauss_bonnet.html](https://adminmrobo.github.io/covariant_chase_lab/practice/gauss_bonnet.vi.html) — Khi tổng ba góc không bằng 180° — Gauss–Bonnet và mũi tên đi một vòng
 
 ## Ngôn ngữ
 

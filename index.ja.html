@@ -409,6 +409,7 @@ footer table{font-size:14px}
 <a href="part2/index.html" class="next"><b>2編 · 続けて読む</b>追跡ドローンとジンバルロック</a>
 <a href="practice/index.html" class="last"><b>最後の章 · 実践練習場</b>五つの現場シミュレーター</a>
 <a href="practice/typhoon.html" class="last"><b>付録 · 台風編</b>進路予報はなぜ難しいのか + ヘルゲート惑星の台風</a>
+<a href="practice/gauss_bonnet.html" class="last"><b>付録・内角の和編</b>ガウス–ボネと一周する矢印</a>
 </div>
 <div class="review"><h4>30秒おさらい — これだけ知って始めましょう</h4><ul>
 <li><b>矢印（ベクトル）</b>：大きさと向きを併せ持つもの。ミサイルが飛ぶ向きが矢印です。</li>
@@ -754,6 +755,7 @@ footer table{font-size:14px}
 </tbody></table></div>
 <div class="bridge gen"><h4>In AI terms — natural gradient</h4><p>Some view the parameter space of a neural network as curved. The metric (ruler) of that space is played by the Fisher information matrix, and the natural gradient is the method of following the steepest descent over it<sup>[5]</sup>.</p><p class="lim">Limits of the analogy: in real learning, the Fisher information matrix is hard to compute exactly, so approximations are used.</p></div>
 <a class="appx" href="practice/typhoon.html"><span>Appendix · Typhoon edition</span><b>Why is typhoon track hard to predict?</b>Covers weather forecasting, typhoon track forecasting, and weather AI (GraphCast, GenCast, etc.). The round Earth, the turning gauge (Coriolis effect), and sin(latitude) all come back. Earth forecast center and Hell Gate (Jupiter, Saturn, Neptune) forecast game →</a>
+<a class="appx" href="practice/gauss_bonnet.html"><span>付録・内角の和編</span><b>三つの角の和が180°にならないとき</b>平面・球・鞍の上で三角形の内角の和を比べます。180°からあふれた角は④曲率の合計で、③のように矢印を一周運んだときに回った角度と同じです。地球儀の三角形ゲーム →</a>
 <div class="bridge field"><h4>Applying it — drones and robots</h4><p>Geometric control that handles a quadrotor drone's attitude directly on the space of rotations (SO(3)) has been studied<sup>[4]</sup>. Robot arm joint space and localization (SLAM) also separate the 'share due to coordinates' from the 'true change'.</p><p class="lim">Limits of the analogy: real systems also deal with sensor noise, delays, and safety rules.</p></div>
 </div></section>
 
@@ -821,7 +823,7 @@ footer table{font-size:14px}
 </tbody></table></div>
 <h3>例示値・説明用モデルであること</h3>
 <ul><li>All missiles, globes, and drones in the games are explanatory models, not real data.</li><li>The map and globe are virtual Earths that do not draw continents. The starting point of the duel and the fruit fly's position are example coordinates.</li><li>The flight speed of the duel (1,000 km/h) is an example value.</li></ul>
-<p>Final section: <a href="practice/index.html">Practice Room</a> · Appendix: <a href="practice/typhoon.html">Why is typhoon track hard?</a> · Next part: <a href="part2/index.html">Part 2 "Tracking Drone and Gimbal Lock"</a></p>
+<p>Final section: <a href="practice/index.html">Practice Room</a> · Appendix: <a href="practice/typhoon.html">Why is typhoon track hard?</a> · <a href="practice/gauss_bonnet.html">三つの角の和が180°にならないとき</a> · Next part: <a href="part2/index.html">Part 2 "Tracking Drone and Gimbal Lock"</a></p>
 <p>Written by Ahn Sangsun (<a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">https://adminmrobo.github.io/who_am_i/who_am_i.html</a>) · CEO, M-Robo Co., Ltd.</p>
 <p>Character art: adminmrobo/fruitfly-lab-expressions @ 86d04ac. Character settings and art may not be used without permission from the copyright holder.</p>
 </div></footer>
