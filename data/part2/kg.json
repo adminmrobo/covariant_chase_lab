@@ -1147,6 +1147,116 @@
      "loc": ""
     }
    ]
+  },
+  {
+   "id": "lab:concept/geodesic-equation",
+   "type": "Concept",
+   "label": {
+    "ko": "측지선 방정식",
+    "en": "Geodesic equation"
+   },
+   "page": "02_drone_gimbal",
+   "anchor": "#geotest",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "math",
+    "ai"
+   ],
+   "definition": {
+    "ko": "눈에 보이는 숫자 변화에 보정(Γ)을 더한 값이 0인지 보는 식. 0이면 측지선.",
+    "en": "checks whether the visible change in numbers plus the correction (Γ) is 0. If it is 0, the path is a geodesic."
+   }
+  },
+  {
+   "id": "lab:sim/p02-straight-check",
+   "type": "Simulation",
+   "label": {
+    "ko": "실험 ③-2 곧은 길 검사기",
+    "en": "Experiment ③-2 Straight-path checker"
+   },
+   "page": "02_drone_gimbal",
+   "anchor": "#geotest",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "math",
+    "ai"
+   ]
+  },
+  {
+   "id": "lab:claim/latitude-geodesic",
+   "type": "Claim",
+   "label": {
+    "ko": "위도선 가운데 적도만 측지선이다",
+    "en": "Among circles of latitude, only the equator is a geodesic"
+   },
+   "page": "02_drone_gimbal",
+   "anchor": "#geotest",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "math",
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "carroll2004spacetime",
+     "loc": "3장"
+    }
+   ]
+  },
+  {
+   "id": "lab:claim/freefall-geodesic",
+   "type": "Claim",
+   "label": {
+    "ko": "중력만 받는 물체는 시공간의 측지선을 따른다",
+    "en": "Objects under gravity alone follow spacetime geodesics"
+   },
+   "page": "02_drone_gimbal",
+   "anchor": "#geotest",
+   "level": 3,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained",
+   "family": "math",
+   "match": [],
+   "domain": [
+    "math",
+    "ai"
+   ],
+   "source": [
+    {
+     "ref": "carroll2004spacetime",
+     "loc": "3장"
+    }
+   ]
+  },
+  {
+   "id": "lab:work/carroll2004spacetime",
+   "type": "Work",
+   "label": {
+    "ko": "Carroll (2004)",
+    "en": "Spacetime and Geometry: An Introduction to General Relativity"
+   },
+   "page": "02_drone_gimbal",
+   "anchor": "#export",
+   "level": 2,
+   "status": "known",
+   "confidence": "high",
+   "coverage": "explained"
   }
  ],
  "edges": [
@@ -1687,6 +1797,69 @@
    "p": "lab:supports",
    "o": "lab:concept/pose-estimation-ai",
    "anchor": "#sum",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/christoffel-symbol",
+   "p": "lab:prerequisiteOf",
+   "o": "lab:concept/geodesic-equation",
+   "anchor": "#geotest",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/geodesic-equation",
+   "p": "lab:partOf",
+   "o": "lab:concept/geodesic",
+   "anchor": "#geotest",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/geodesic-equation",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/p02-straight-check",
+   "anchor": "#geotest",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/rotation-geodesic",
+   "p": "lab:demonstratedBy",
+   "o": "lab:sim/p02-straight-check",
+   "anchor": "#geotest",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/latitude-geodesic",
+   "p": "lab:supports",
+   "o": "lab:concept/geodesic-equation",
+   "anchor": "#geotest",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/freefall-geodesic",
+   "p": "lab:supports",
+   "o": "lab:concept/geodesic-equation",
+   "anchor": "#geotest",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/latitude-geodesic",
+   "p": "lab:assertedIn",
+   "o": "lab:work/carroll2004spacetime",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:claim/freefall-geodesic",
+   "p": "lab:assertedIn",
+   "o": "lab:work/carroll2004spacetime",
+   "anchor": "#export",
+   "confidence": "high"
+  },
+  {
+   "s": "lab:concept/geodesic-equation",
+   "p": "lab:broader",
+   "o": "lab:topic/calculus-optimization-math",
+   "anchor": "#geotest",
    "confidence": "high"
   }
  ]

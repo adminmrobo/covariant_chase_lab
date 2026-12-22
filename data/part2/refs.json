@@ -245,5 +245,45 @@
    "checkedBy": "웹 검색으로 원문과 대조 (2026-11-23)",
    "checkedSource": "web"
   }
+ },
+ {
+  "id": "carroll2004spacetime",
+  "type": "book",
+  "title": "Spacetime and Geometry: An Introduction to General Relativity",
+  "author": [
+   {
+    "family": "Carroll",
+    "given": "Sean M."
+   }
+  ],
+  "issued": {
+   "date-parts": [
+    [
+     2004
+    ]
+   ]
+  },
+  "publisher": "Addison Wesley",
+  "lab": {
+   "work": "lab:work/carroll2004spacetime",
+   "role": "background",
+   "supports": [
+    "lab:claim/latitude-geodesic",
+    "lab:claim/freefall-geodesic"
+   ],
+   "locs": [
+    "3장"
+   ],
+   "verified": {
+    "title": true,
+    "author": true,
+    "year": true,
+    "container": true,
+    "pages": false,
+    "doi": false
+   },
+   "checkedBy": "작성자 지식, 외부 대조 안 함",
+   "checkedSource": "page"
+  }
  }
 ]
