@@ -981,7 +981,7 @@ function frame3g(){var f=fit($('cv3g')),c=f.c,W=f.W,H=f.H,g=G(c,mkView(-125*D+S3
  var la=S3g.la*D,l0=-20*D,P0=sph(la,l0),E=east(l0),a=[],b=[];for(var i=0;i<=120;i++){var s=1.5*i/120;a.push(sph(la,l0+s/Math.cos(la)));b.push(add([P0[0]*Math.cos(s),P0[1]*Math.cos(s),P0[2]*Math.cos(s)],E,Math.sin(s)))}
  line3(g,a,'#c9302c',S3g.la?3.5:7,false);line3(g,b,'#13733a',3.5,false);[[a,'#c9302c'],[b,'#13733a']].forEach(function(o){var p=g.P(o[0][120]);c.globalAlpha=p[2]<0?.35:1;c.fillStyle=o[1];c.beginPath();c.arc(p[0],p[1],6,0,TAU);c.fill();c.globalAlpha=1});
  var s0=g.P(P0);c.fillStyle='#16212b';c.beginPath();c.arc(s0[0],s0[1],5,0,TAU);c.fill();label(c,'출발',s0[0]-8,s0[1]+14,'#16212b',12,'right');
- label(c,'빨강 = 위도선',10,20,'#c9302c',12);label(c,'초록 = 측지선',10,38,'#13733a',12);stamp(c,W,ST)}
+ label(c,'빨강 = 위도선',10,H-32,'#c9302c',12);label(c,'초록 = 측지선',10,H-14,'#13733a',12);stamp(c,W,ST)}
 $('la3').addEventListener('input',function(e){S3g.la=+e.target.value;S3g.touched=true;$('la3o').textContent=S3g.la+'°';calc3g()});
 ['y3','p3','r3'].forEach(function(i){$(i).addEventListener('input',calc3g)});
 dragYaw($('cv3g'),S3g);calc3g();
