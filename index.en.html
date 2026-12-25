@@ -307,6 +307,7 @@ footer table{font-size:14px}
 <!-- /lab-kg:head -->
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix -->
 
+
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans","IBM Plex Sans KR",system-ui,sans-serif}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
@@ -401,15 +402,16 @@ footer table{font-size:14px}
 <section class="blk" id="map"><div class="wrap">
 <h2>Big picture — the limit of each step is the reason for the next</h2>
 <div class="route">
-<a href="#lv1"><b>① Radar error</b>Find the spurious change in numerical change</a>
-<a href="#lv2"><b>② Correction table Γ</b>Compute and subtract the turn of the grid</a>
-<a href="#lv3"><b>③ Parallel transport</b>Compare where there is no reference axis</a>
-<a href="#lv4"><b>④ Curvature</b>An arrow that returns turned after a full loop</a>
-<a href="#lv5"><b>⑤ Geodesics</b>The straightest chase route on a curved surface</a>
-<a href="part2/index.html" class="next"><b>Part 2 · Keep reading</b>Pursuit drones and gimbal lock</a>
-<a href="practice/index.html" class="last"><b>Last stop · Practice lab</b>Five on-site simulators</a>
-<a href="practice/typhoon.html" class="last"><b>Appendix · Typhoon edition</b>Why typhoon track forecasts are hard + the Hell Gate planet typhoon</a>
-<a href="practice/gauss_bonnet.html" class="last"><b>Appendix · Angle-sum edition</b>Gauss–Bonnet and an arrow carried once around</a>
+<a href="#lv1"><b>① 레이더 오작동</b>숫자 변화 속 가짜 변화 발견</a>
+<a href="#lv2"><b>② 보정표 Γ</b>눈금이 돈 몫을 계산해 빼기</a>
+<a href="#lv3"><b>③ 평행이동</b>기준 축이 없는 곳에서 비교하기</a>
+<a href="#lv4"><b>④ 곡률</b>한 바퀴 돌면 돌아가 있는 화살표</a>
+<a href="#lv5"><b>⑤ 측지선</b>휘어진 면에서 가장 곧은 추격로</a>
+<a href="part2/index.html" class="next"><b>2편 · 이어 읽기</b>추적 드론과 짐벌락</a>
+<a href="practice/index.html" class="last"><b>마지막 장 · 실전 연습장</b>다섯 현장 시뮬레이터</a>
+<a href="practice/typhoon.html" class="last"><b>부록 · 태풍 편</b>진로 예보는 왜 어려울까 + 헬게이트 행성 태풍</a>
+<a href="practice/inverse_square.html" class="last"><b>부록 · 신호 세기 편</b>역제곱 법칙과 휘어진 면</a>
+<a href="practice/gauss_bonnet.html" class="last"><b>부록 · 각의 합 편</b>가우스–보네와 화살표 한 바퀴</a>
 </div>
 <div class="review"><h4>30-second review — know this before you start</h4><ul>
 <li><b>Arrow (vector)</b>: something with both magnitude and direction. The direction a missile flies is an arrow.</li>
@@ -754,8 +756,9 @@ footer table{font-size:14px}
 <tr><td>Second figure: Γ and "Curvature ⇒ net rotation"</td><td>Separates Γ (the coordinate share, ②) from curvature (net rotation after a loop, ④)</td><td>Γ ≠ 0 can still have zero curvature</td></tr>
 </tbody></table></div>
 <div class="bridge gen"><h4>In AI terms — natural gradient</h4><p>Some views treat a neural network's parameter space as curved. The Fisher information matrix plays the role of the ruler (metric) on that space, and the natural gradient follows the steepest descent on it<sup>[5]</sup>.</p><p class="lim">Limits of the analogy: in real training, the Fisher information matrix is hard to compute exactly, so approximations are used.</p></div>
-<a class="appx" href="practice/typhoon.html"><span>Appendix · Typhoon edition</span><b>Why are typhoon tracks hard to predict?</b>Covers weather forecasting, typhoon track forecasts, and AI weather models (GraphCast, GenCast, etc.). The round Earth, the turning grid (Coriolis effect), and sin(latitude) all come back. Earth forecast centers and the Hell Gate (Jupiter, Saturn, Neptune) forecast game →</a>
-<a class="appx" href="practice/gauss_bonnet.html"><span>Appendix · Angle-sum edition</span><b>When a triangle's angles don't add up to 180°</b>Compare the angle sum of triangles on a flat sheet, a sphere and a saddle. The excess over 180° is the total of ④ curvature, and equals how far an arrow turns when carried once around as in ③. Globe triangle game →</a>
+<a class="appx" href="practice/typhoon.html"><span>부록 · 태풍 편</span><b>태풍 진로는 왜 맞히기 어려울까</b>기상 예측, 태풍 진로 예보, 기상 인공지능(GraphCast·GenCast 등)을 다룹니다. 둥근 지구·돌아가는 눈금(코리올리 효과)·sin(위도)가 모두 다시 나옵니다. 지구 예보 센터와 헬게이트(목성·토성·해왕성) 예보 게임 →</a>
+<a class="appx" href="practice/inverse_square.html"><span>부록 · 신호 세기 편</span><b>멀어질수록 신호는 얼마나 약해질까</b>역제곱 법칙(거리 2배면 ¼), 레이더 왕복 신호(1/r⁴)를 다룹니다. 실험 ④의 구 넓이 4π와 ④ 곡률이 다시 나옵니다. 둥근 지구 표면에서는 원의 둘레가 달라져 신호가 덜 약해지고 정반대 지점에서 다시 모입니다. 레이더 탐지 거리 게임과 지구 표면 둘레 재기 게임 →</a>
+<a class="appx" href="practice/gauss_bonnet.html"><span>부록 · 각의 합 편</span><b>세 각의 합이 180°가 아닐 때</b>평평한 면·공·말안장에서 삼각형 세 각의 합을 비교합니다. 180°에서 넘친 각이 곧 ④ 곡률의 합이고, ③처럼 화살표를 한 바퀴 옮겼을 때 돌아간 각도와 같습니다. 지구본 삼각형 게임 →</a>
 <div class="bridge field"><h4>Taking it to the field — drones and robots</h4><p>Geometric control that handles a quadrotor drone's attitude directly on the space of rotations (SO(3)) has been studied<sup>[4]</sup>. Robot arm joint space and position estimation (SLAM) also separate the 'coordinate share' from the 'true change'.</p><p class="lim">Limits of the analogy: real systems also deal with sensor noise, delay, and safety rules.</p></div>
 </div></section>
 
@@ -782,6 +785,7 @@ footer table{font-size:14px}
 <li>The drone is fine. The coordinate of 'three angles' has broken down at that spot. It is the same story as the fake change in ①.</li>
 <li>In Part 2, the AbaBot team strikes back by learning to differentiate directly on the space of rotations.</li></ol></div>
 <p style="margin-top:18px"><a class="appx" href="part2/index.html"><span>Keep reading</span><b>Open Part 2 'Chase drone and gimbal lock'</b>Three angles · gimbal lock · space of rotations · quaternions · geometric control</a></p>
+<p style="margin-top:10px"><a class="appx" href="https://adminmrobo.github.io/air_flow_lab/"><span>3편</span><b>「공기 중의 움직임」 열기</b>드론 · 흐름 숫자(레이놀즈 수) · 날개 실속 · 회전 보정 · AI 대리 모델 · 바람 속 추적전</a></p>
 </div></section>
 
 <!-- 아웃트로 -->
@@ -823,7 +827,7 @@ footer table{font-size:14px}
 </tbody></table></div>
 <h3>Illustrative example values / illustrative model</h3>
 <ul><li>All the missiles, globes, and drones in the games are explanatory models, not real data.</li><li>The maps and globes are a hypothetical Earth without continents. The starting point of the showdown and the fruit fly positions are example coordinates.</li><li>The flight speed of the showdown (1,000 km/h) is an example value.</li></ul>
-<p>Last section: <a href="practice/index.html">Practice room</a> · Appendix: <a href="practice/typhoon.html">Why are typhoon tracks hard?</a> · <a href="practice/gauss_bonnet.html">When a triangle's angles don't add up to 180°</a> · Next part: <a href="part2/index.html">Part 2 'Chase drone and gimbal lock'</a></p>
+<p>마지막 장: <a href="practice/index.html">실전 연습장</a> · 부록: <a href="practice/typhoon.html">태풍 진로는 왜 어려울까</a> · <a href="practice/inverse_square.html">역제곱 법칙과 휘어진 면</a> · <a href="practice/gauss_bonnet.html">세 각의 합이 180°가 아닐 때</a> · 다음 편: <a href="part2/index.html">2편 「추적 드론과 짐벌락」</a> · <a href="https://adminmrobo.github.io/air_flow_lab/">3편 「공기 중의 움직임」</a></p>
 <p>Written by Ahn Sangsun (<a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">https://adminmrobo.github.io/who_am_i/who_am_i.html</a>) · CEO, M-Robo Inc.</p>
 <p>Character art: adminmrobo/fruitfly-lab-expressions @ 86d04ac. Character designs and art may not be used without the copyright holder's permission.</p>
 </div></footer>

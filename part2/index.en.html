@@ -307,6 +307,7 @@ footer table{font-size:14px}
 <!-- /lab-kg:head -->
 <!-- px-fix v1 --><style id="px-fix">img{image-rendering:auto!important}</style><script id="px-fix-js">(function(){var R=window.ResizeObserver;function f(i){var n=i.naturalWidth,w=i.getBoundingClientRect().width;if(!n||!w)return;var s=w*(window.devicePixelRatio||1)/n;i.style.setProperty("image-rendering",s>=1.95?"pixelated":"auto","important")}var ro=R?new R(function(es){es.forEach(function(e){f(e.target)})}):null;function a(i){if(i.__px)return;i.__px=1;i.addEventListener("load",function(){f(i)});if(ro)ro.observe(i);f(i)}function all(r){(r||document).querySelectorAll&&(r||document).querySelectorAll("img").forEach(a)}function go(){all();if(window.MutationObserver)new MutationObserver(function(ms){ms.forEach(function(m){m.addedNodes.forEach(function(n){if(n.nodeType!==1)return;if(n.tagName==="IMG")a(n);else all(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("resize",function(){document.querySelectorAll("img").forEach(f)})}if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go()})();</script><!-- /px-fix -->
 
+
 <link rel="alternate" hreflang="ko" href="index.html"><link rel="alternate" hreflang="en" href="index.en.html"><link rel="alternate" hreflang="zh-CN" href="index.zh.html"><link rel="alternate" hreflang="ja" href="index.ja.html"><link rel="alternate" hreflang="uz" href="index.uz.html"><link rel="alternate" hreflang="ru" href="index.ru.html"><link rel="alternate" hreflang="vi" href="index.vi.html"><link rel="alternate" hreflang="x-default" href="index.html"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap"><style data-i18n-font>body,button,input,select,textarea{font-family:"IBM Plex Sans","IBM Plex Sans KR",system-ui,sans-serif}</style>
 <style id="i18n-wrap">p,li,td,th,dd,dt,h1,h2,h3,h4,h5,h6,figcaption,label,button,summary,a,span,b,strong,em,i{overflow-wrap:anywhere}img,svg,canvas,video,iframe{max-width:100%}@media (max-width:760px){table{display:block;max-width:100%;overflow-x:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere}nav,[role=tablist],.tabs,.chips,.btns,.toolbar{flex-wrap:wrap}body *{min-width:0}span,b,strong,em,label,.chip,.logo,.brand{white-space:normal}b,i,strong,p,li{white-space:normal!important}nav{max-width:100vw;overflow-x:auto}}</style></head>
 <body>
@@ -566,55 +567,55 @@ footer table{font-size:14px}
 <li>If you split the three angles evenly, you travel a bent path through the space of rotations.</li>
 <li>The geodesic (slerp) turns evenly around one axis and goes the shortest way. In animation, this difference shows up as "wobbling."</li>
 <li>Because the same orientation can be written with different triples of numbers, you can't tell from the numbers alone how far you must turn.</li></ol></div>
-<!-- geodesic check -->
-<h3 id="geotest" style="margin-top:44px">One step further — checking with numbers whether a path is really straight</h3>
+<!-- 곧은 길 검사 -->
+<h3 id="geotest" style="margin-top:44px">한 걸음 더 — 이 길이 정말 곧은지 숫자로 검사하기</h3>
 <div class="talk">
-<div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="think" alt="" aria-hidden="true"><div><b class="name">Assistant Haru</b><p>I get that a geodesic is the straightest path. But how do I check whether the path in front of me is one?</p></div></div>
-<div class="say" data-who="robo"><img class="who" data-who="robo" data-mood="calc" alt="" aria-hidden="true"><div><b class="name">AbaBot</b><p>Just head east along the 45° latitude line! The latitude number never changes, so the path is straight.</p></div></div>
-<div class="say" data-who="fly"><img class="who" data-who="fly" data-mood="point" alt="" aria-hidden="true"><div><b class="name">Fruit Fly Researcher</b><p>The number didn't change. That doesn't mean you didn't turn. You fell for this in Part 1 already. Measure how far you turned the steering wheel.</p></div></div>
+<div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="think" alt="" aria-hidden="true"><div><b class="name">Assistant Haru</b><p>측지선이 가장 곧은 길이라는 건 알겠어요. 그런데 눈앞의 길이 측지선인지 아닌지는 어떻게 확인해요?</p></div></div>
+<div class="say" data-who="robo"><img class="who" data-who="robo" data-mood="calc" alt="" aria-hidden="true"><div><b class="name">AbaBot</b><p>위도 45° 선을 따라 동쪽으로만 가면 된다! 위도 숫자가 하나도 안 변하니 곧은 길이다.</p></div></div>
+<div class="say" data-who="fly"><img class="who" data-who="fly" data-mood="point" alt="" aria-hidden="true"><div><b class="name">Fruit Fly Researcher</b><p>숫자가 안 변한 거지, 안 꺾은 게 아니야. 1편에서 당해 놓고 또 그러네. 핸들을 얼마나 돌렸는지 재 봐.</p></div></div>
 </div>
-<p>Suppose you drive east along a line of latitude on Earth. To stay on that line, how much must you turn the steering wheel every 100 km? In the Northern Hemisphere it is always to the left (north).</p>
-<div class="tw"><table class="tb" style="min-width:0;width:100%"><thead><tr><th>Path</th><th>Turn per 100 km</th><th>Geodesic?</th></tr></thead><tbody>
-<tr><td>Equator (latitude 0°)</td><td>0°</td><td>Yes. It never turns</td></tr>
-<tr><td>45° latitude line</td><td>about 0.90°</td><td>No. It keeps turning a little</td></tr>
-<tr><td>60° latitude line</td><td>about 1.56°</td><td>No. It turns even more</td></tr></tbody></table></div>
-<p>There is just one test. <b>If the turn is 0 all the way along, the path is a geodesic</b>. If it is not 0, it isn't. Change the latitude below and see for yourself.</p>
-<div class="panel"><h3>Experiment ③-2 Straight-path checker — measure on Earth, then again on the drone's rotation</h3>
-<div class="pgrid"><div><div class="fig"><canvas id="cv3g" aria-label="Globe comparing a latitude line and a geodesic that both start east from the same place"></canvas></div><p class="hint">Both start at the same place, head east, and cover the same distance. Red = following the latitude line, green = never turning the wheel (geodesic). Drag left or right to turn the globe.</p></div>
+<p>지구 위에서 위도선을 따라 동쪽으로 달린다고 해 봅시다. 위도선에서 벗어나지 않으려면 100 km마다 핸들을 얼마나 돌려야 할까요? 북반구에서는 늘 왼쪽(북쪽)입니다.</p>
+<div class="tw"><table class="tb" style="min-width:0;width:100%"><thead><tr><th>달리는 길</th><th>100 km마다 꺾는 각도</th><th>측지선인가</th></tr></thead><tbody>
+<tr><td>적도 (위도 0°)</td><td>0°</td><td>예. 한 번도 안 꺾습니다</td></tr>
+<tr><td>위도 45° 선</td><td>약 0.90°</td><td>아니요. 계속 조금씩 꺾습니다</td></tr>
+<tr><td>위도 60° 선</td><td>약 1.56°</td><td>아니요. 더 많이 꺾습니다</td></tr></tbody></table></div>
+<p>검사 방법은 하나입니다. <b>길을 가는 내내 꺾은 각도가 0이면 측지선</b>, 0이 아니면 측지선이 아닙니다. 아래에서 위도를 바꿔 확인해 보세요.</p>
+<div class="panel"><h3>실험 ③-2 곧은 길 검사기 — 지구에서 재고, 드론 회전에서 다시 재기</h3>
+<div class="pgrid"><div><div class="fig"><canvas id="cv3g" aria-label="같은 곳에서 동쪽으로 출발한 위도선과 측지선을 비교하는 지구본"></canvas></div><p class="hint">같은 곳에서 똑같이 동쪽으로 출발해 같은 거리를 갑니다. 빨강 = 위도선 따라가기, 초록 = 핸들을 안 꺾고 가기(측지선). 좌우로 끌면 지구본이 돕니다.</p></div>
 <div class="ctrl">
-<div><div class="glabel"><label for="la3">Starting latitude</label><span class="val" id="la3o">45°</span></div><input type="range" id="la3" min="0" max="75" value="45"></div>
-<div class="read"><b>Earth — turn per 100 km</b>
-<div class="row3"><span>Latitude line</span><div class="bar z r"><i id="b3k"></i></div><span id="n3k">0.90°</span></div>
+<div><div class="glabel"><label for="la3">출발 위도</label><span class="val" id="la3o">45°</span></div><input type="range" id="la3" min="0" max="75" value="45"></div>
+<div class="read"><b>지구 — 100 km마다 꺾는 각도</b>
+<div class="row3"><span>위도선</span><div class="bar z r"><i id="b3k"></i></div><span id="n3k">0.90°</span></div>
 <div class="row3"><span>Geodesic</span><div class="bar z"><i></i></div><span>0°</span></div></div>
-<div class="read"><b>Drone — how far the rotation axis wobbles</b>
+<div class="read"><b>드론 — 도는 동안 회전축이 흔들린 각도</b>
 <div class="row3"><span>three-angle path</span><div class="bar z r"><i id="b3w"></i></div><span id="n3w">0°</span></div>
 <div class="row3"><span>Geodesic</span><div class="bar z"><i></i></div><span>0°</span></div>
 <p class="hint" id="t3w" style="margin:0"></p></div>
-<div class="mission"><strong>Mission</strong> ① Find the latitude line whose turn is 0° ② Find a latitude that turns more than 1° per 100 km<p class="insight" id="msg3g" aria-live="polite"></p></div>
+<div class="mission"><strong>미션</strong> ① 꺾는 각도가 0°인 위도선 찾기 ② 100 km마다 1° 넘게 꺾는 위도 찾기<p class="insight" id="msg3g" aria-live="polite"></p></div>
 </div></div></div>
-<div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">Assistant Haru</b><p>The drone's target comes from Experiment ③ above. With yaw 180°, pitch 45°, roll 180° the rotation axis wobbles by up to 70°, and with only one axis turned it is 0°. The test we used on Earth works for rotations too!</p></div></div>
-<details><summary>As a formula — the geodesic equation (you can skip this)</summary>
-<p>This writes "the turn is 0" in one line. The correction table Γ from Part 1 appears again here.</p>
+<div class="say" data-who="asst"><img class="who" data-who="asst" data-mood="report" alt="" aria-hidden="true"><div><b class="name">Assistant Haru</b><p>드론 쪽 목표는 위의 실험 ③에서 가져와요. 요 180°, 피치 45°, 롤 180°면 회전축이 최대 70° 흔들리고, 한 축만 돌리면 0°예요. 지구에서 쓴 검사가 회전에서도 그대로 통하네요!</p></div></div>
+<details><summary>식으로 보면 — 측지선 방정식 (몰라도 됩니다)</summary>
+<p>위의 "꺾은 양이 0"을 한 줄로 적은 식입니다. 1편의 보정표 Γ가 여기서 다시 나옵니다.</p>
 <p style="font-size:19px;text-align:center"><b>d²x<sup>k</sup>/dt² + Γ<sup>k</sup><sub>ij</sub> (dx<sup>i</sup>/dt)(dx<sup>j</sup>/dt) = 0</b></p>
 <div class="tw"><table class="tb" style="min-width:0;width:100%"><tbody>
-<tr><td style="white-space:nowrap;width:6.5em">x<sup>k</sup></td><td>The numbers that record a position. On Earth, latitude and longitude</td></tr>
-<tr><td>dx/dt</td><td>How fast those numbers change</td></tr>
-<tr><td>d²x/dt²</td><td>How much that speed itself changes. The visible change in the numbers</td></tr>
-<tr><td>The part with Γ</td><td>The correction for the share caused by the grid turning</td></tr>
-<tr><td>= 0</td><td>If the two add up to 0, the path does not really turn</td></tr></tbody></table></div>
-<div class="calc"><p><b>Try it once with numbers</b> (45° latitude line, Earth's radius taken as 1, moving at speed 1)</p>
-<p>① The latitude number stays the same → visible change <b>0</b></p>
-<p>② The 45° latitude circle has radius cos 45° ≈ 0.707 → longitude changes at speed 1 ÷ 0.707 ≈ 1.414</p>
-<p>③ Correction = sin 45° × cos 45° × 1.414² = 0.5 × 2 = <b>1</b></p>
-<p>④ 0 + 1 = 1. It is not 0, so this is not a geodesic. On the equator sin 0° = 0, so the correction is also 0 and it is a geodesic.</p>
-<p>⑤ Turning this 1 into an angle gives 100 ÷ 6,371 × 57.3° ≈ <b>0.90°</b>, the number in the table above.</p></div>
-<p>Only the latitude equation is worked out here. The longitude equation is automatically 0 as long as latitude does not change.</p></details>
-<div class="bridge field"><h4>Where this equation went — planets follow geodesics too</h4><p>In 1915 Einstein explained gravity as "time and space curving together." A planet under gravity alone is not being pulled off a straight course. It takes the straightest path in curved spacetime. The test is the same equation, with Γ replaced by the one for spacetime<sup>[8]</sup>.</p><p class="lim">Note: it is not only space that curves. This is a world of four numbers that includes time. That is why a planet's path does not look straight in a picture that shows space alone.</p>
-<details><summary>Four steps that led here (1827 → 1915)</summary><ul>
-<li><b>1827 Gauss</b>: you can measure whether a surface is curved without ever leaving it</li>
-<li><b>1854 Riemann</b>: set a ruler (metric g) at every place and the geometry of a curved space follows</li>
-<li><b>1869 Christoffel</b>: the correction table Γ is computed from that ruler</li>
-<li><b>1915 Einstein</b>: geodesics of curved spacetime explain the paths of planets</li></ul></details></div>
+<tr><td style="white-space:nowrap;width:6.5em">x<sup>k</sup></td><td>자리를 적는 숫자. 지구라면 위도와 경도</td></tr>
+<tr><td>dx/dt</td><td>그 숫자가 변하는 빠르기</td></tr>
+<tr><td>d²x/dt²</td><td>빠르기가 또 얼마나 변하는지. 눈에 보이는 숫자 변화</td></tr>
+<tr><td>Γ가 붙은 부분</td><td>눈금이 돌아서 생긴 몫을 바로잡는 보정</td></tr>
+<tr><td>= 0</td><td>둘을 더해 0이면 진짜로는 안 꺾은 길</td></tr></tbody></table></div>
+<div class="calc"><p><b>숫자로 한 번 해 보기</b> (위도 45° 선, 지구 반지름을 1로 보고 빠르기 1로 달리기)</p>
+<p>① 위도 숫자는 그대로 → 눈에 보이는 변화 <b>0</b></p>
+<p>② 위도 45° 동그라미의 반지름은 cos 45° ≈ 0.707 → 경도가 변하는 빠르기 1 ÷ 0.707 ≈ 1.414</p>
+<p>③ 보정 = sin 45° × cos 45° × 1.414² = 0.5 × 2 = <b>1</b></p>
+<p>④ 0 + 1 = 1. 0이 아니므로 측지선이 아닙니다. 적도에서는 sin 0° = 0이라 보정도 0이고, 측지선입니다.</p>
+<p>⑤ 이 1을 각도로 바꾸면 100 ÷ 6,371 × 57.3° ≈ <b>0.90°</b>. 위 표의 숫자입니다.</p></div>
+<p>여기서는 위도 쪽 식만 계산했습니다. 경도 쪽 식은 위도가 변하지 않으면 저절로 0이 됩니다.</p></details>
+<div class="bridge field"><h4>이 식이 간 곳 — 행성도 측지선을 따라갑니다</h4><p>1915년 아인슈타인은 중력을 "시간과 공간이 함께 휘어진 것"으로 설명했습니다. 중력만 받는 행성은 끌려가며 꺾이는 것이 아니라, 휘어진 시공간에서 가장 곧은 길을 갑니다. 검사하는 식은 위와 같고, 보정표 Γ만 시공간의 것으로 바뀝니다<sup>[8]</sup>.</p><p class="lim">주의: 공간만 휜 것이 아니라 시간까지 넣은 네 숫자의 세계입니다. 그래서 공간만 그린 그림에서는 행성의 길이 곧아 보이지 않습니다.</p>
+<details><summary>여기까지 온 네 걸음 (1827 → 1915)</summary><ul>
+<li><b>1827 가우스</b>: 면이 휘었는지는 면 밖으로 나가지 않고도 잴 수 있다</li>
+<li><b>1854 리만</b>: 자리마다 자 눈금(계량 g)을 정하면 휘어진 공간의 기하가 나온다</li>
+<li><b>1869 크리스토펠</b>: 그 자 눈금에서 보정표 Γ를 계산한다</li>
+<li><b>1915 아인슈타인</b>: 휘어진 시공간의 측지선으로 행성의 길을 설명한다</li></ul></details></div>
 <p class="lim">Limit of this step: to find a path in rotation space, you need numbers that record rotations without breaking. → ④ Quaternions</p>
 <div class="say" data-who="doc"><img class="who" data-who="doc" data-mood="magic" alt="" aria-hidden="true"><div><b class="name">Doctor</b><p>In other words, "the three numbers are similar = the orientations are similar" is not true. Orientation distance has to be measured in the space of rotations.</p></div></div>
 <div class="quiz" data-quiz="lv3"></div>
@@ -813,11 +814,11 @@ footer table{font-size:14px}
 <tr><td>[5]</td><td>Attitude representations (rotation matrices, Euler angles, unit quaternions) and conversions</td><td>Diebel, J. (2006). Representing Attitude: Euler Angles, Unit Quaternions, and Rotation Vectors. Stanford University technical report</td></tr>
 <tr><td>[6]</td><td>Unit quaternions of opposite sign are the same orientation (double cover)</td><td>A perspective on Attitude Control Issues and Techniques (2022), arXiv:2206.15077; Parwana, H. &amp; Kothari, M. (2017). Quaternions and Attitude Representation, arXiv:1708.08680</td></tr>
 <tr><td>[7]</td><td>Singularities and discontinuities of Euler angles, continuity of unit quaternions</td><td>Parwana &amp; Kothari (2017), arXiv:1708.08680; Hashim (2019), arXiv:1909.06669</td></tr>
-<tr><td>[8]</td><td>The geodesic equation, Christoffel symbols, and why objects under gravity alone follow spacetime geodesics</td><td>Carroll, S. M. (2004). <i>Spacetime and Geometry: An Introduction to General Relativity</i>. Addison Wesley, Chapter 3 · Outline reference: Logic Gate, "Riemannian Geometry" infographic (logicgateplus.com). Its images are not used; figures were redrawn and numbers recalculated</td></tr>
+<tr><td>[8]</td><td>측지선 방정식, 크리스토펠 기호, 중력만 받는 물체가 시공간의 측지선을 따른다는 설명</td><td>Carroll, S. M. (2004). <i>Spacetime and Geometry: An Introduction to General Relativity</i>. Addison Wesley, 3장 · 구성 참고: Logic Gate, "Riemannian Geometry" 인포그래픽(logicgateplus.com). 그림은 쓰지 않고 새로 그렸으며 숫자는 새로 계산</td></tr>
 </tbody></table></div>
 <h3>Illustrative example values / illustrative model</h3>
-<ul><li>Experiment ③-2 simplifies Earth to a perfect sphere of radius 6,371 km. Wind and terrain are not included.</li><li>All drones in the game are illustrative models, not real flight data. Experiment ⑤ and the showdown use a simple model that sets the turn rate directly (max 360°/s).</li><li>The victory condition of the showdown (average error 10°) is an example value.</li></ul>
-<p>Previous part: <a href="../index.html">Part 1 "Covariant derivative — measuring only the bend that really happened"</a> · Appendix: <a href="../practice/index.html#gimbal">Practice Room (Part 2 field)</a> · <a href="../practice/typhoon.html">Typhoon edition</a></p>
+<ul><li>실험 ③-2는 지구를 반지름 6,371 km의 완전한 공으로 단순하게 봤습니다. 바람과 땅 모양은 넣지 않았습니다.</li><li>All drones in the game are illustrative models, not real flight data. Experiment ⑤ and the showdown use a simple model that sets the turn rate directly (max 360°/s).</li><li>The victory condition of the showdown (average error 10°) is an example value.</li></ul>
+<p>이전 편: <a href="../index.html">1편 「공변미분 — 진짜로 꺾인 만큼만 재기」</a> · 부록: <a href="../practice/index.html#gimbal">실전 연습장 (2편 현장)</a> · <a href="../practice/typhoon.html">태풍 편</a> · 다음 편: <a href="https://adminmrobo.github.io/air_flow_lab/">3편 「공기 중의 움직임」</a></p>
 <p>Written by Ahn Sangsun (<a href="https://adminmrobo.github.io/who_am_i/who_am_i.html">https://adminmrobo.github.io/who_am_i/who_am_i.html</a>) · CEO, M-Robo Inc.</p>
 <p>Character art: adminmrobo/fruitfly-lab-expressions @ 86d04ac. Character designs and art may not be used without the copyright holder's permission.</p>
 </div></footer>
@@ -971,21 +972,20 @@ function frame3(dt){var f=fit($('cv3')),c=f.c,W=f.W,H=f.H;if(!S3.calc)calc3();if
 ['y3:y','p3:p','r3:r'].forEach(function(s){var a=s.split(':');$(a[0]).addEventListener('input',function(e){S3[a[1]]=+e.target.value;S3.touched=true;$(a[0]+'o').textContent=S3[a[1]]+'°';calc3();S3.t=1})});
 $('go3').addEventListener('click',function(){S3.t=reduce?1:0;S3.run=true});
 dragYaw($('cv3'),S3);
-/* ③-2 straight-path checker */
+/* ③-2 곧은 길 검사기: 위도선의 꺾임 = tan(위도)/R, 세 각도 길의 회전축 흔들림 = 처음 축과 가장 많이 벌어진 각도 */
 var S3g={la:45,dy:0,touched:false,done:[false,false]};
 function axisWobble(y,p,r){var a=null,m=0;for(var i=0;i<=200;i++){var t=i/200,w=eulerRatesToBody(r*D*t,p*D*t,y*D,p*D,r*D),n=Math.hypot(w[0],w[1],w[2]);if(n<1e-9)return 0;w=[w[0]/n,w[1]/n,w[2]/n];if(!a)a=w;m=Math.max(m,vang(a,w))}return m<.05?0:m}
-function calc3g(){var k=Math.tan(S3g.la*D)*100/6371/D,w=axisWobble(S3.y,S3.p,S3.r);setBar('b3k',k/3.4,1);$('n3k').textContent=k?k.toFixed(2)+'°':'0°';setBar('b3w',w/180,1);$('n3w').textContent=w.toFixed(0)+'°';$('t3w').textContent='Target from Experiment ③: yaw '+S3.y+'°, pitch '+S3.p+'°, roll '+S3.r+'°';
- if(S3g.touched){if(!S3g.done[0]&&S3g.la===0){S3g.done[0]=true;msg('msg3g','Mission ① passed! Among the latitude lines, only the equator is a geodesic.',true)}
-  if(!S3g.done[1]&&k>1){S3g.done[1]=true;msg('msg3g','Mission ② passed! At latitude '+S3g.la+'° the path turns '+k.toFixed(2)+'° per 100 km.',true)}}}
+function calc3g(){var k=Math.tan(S3g.la*D)*100/6371/D,w=axisWobble(S3.y,S3.p,S3.r);setBar('b3k',k/3.4,1);$('n3k').textContent=k?k.toFixed(2)+'°':'0°';setBar('b3w',w/180,1);$('n3w').textContent=w.toFixed(0)+'°';$('t3w').textContent='실험 ③의 목표: 요 '+S3.y+'°, 피치 '+S3.p+'°, 롤 '+S3.r+'°';
+ if(S3g.touched){if(!S3g.done[0]&&S3g.la===0){S3g.done[0]=true;msg('msg3g','미션 ① 통과! 위도선 가운데 적도만 측지선입니다.',true)}
+  if(!S3g.done[1]&&k>1){S3g.done[1]=true;msg('msg3g','미션 ② 통과! 위도 '+S3g.la+'° 선은 100 km마다 '+k.toFixed(2)+'° 꺾습니다.',true)}}}
 function frame3g(){var f=fit($('cv3g')),c=f.c,W=f.W,H=f.H,g=G(c,mkView(-125*D+S3g.dy,24*D),W/2,H/2+8,Math.min(W,H)*.4);globe(g);
  var la=S3g.la*D,l0=-20*D,P0=sph(la,l0),E=east(l0),a=[],b=[];for(var i=0;i<=120;i++){var s=1.5*i/120;a.push(sph(la,l0+s/Math.cos(la)));b.push(add([P0[0]*Math.cos(s),P0[1]*Math.cos(s),P0[2]*Math.cos(s)],E,Math.sin(s)))}
  line3(g,a,'#c9302c',S3g.la?3.5:7,false);line3(g,b,'#13733a',3.5,false);[[a,'#c9302c'],[b,'#13733a']].forEach(function(o){var p=g.P(o[0][120]);c.globalAlpha=p[2]<0?.35:1;c.fillStyle=o[1];c.beginPath();c.arc(p[0],p[1],6,0,TAU);c.fill();c.globalAlpha=1});
  var s0=g.P(P0);c.fillStyle='#16212b';c.beginPath();c.arc(s0[0],s0[1],5,0,TAU);c.fill();label(c,'Start',s0[0]-8,s0[1]+14,'#16212b',12,'right');
- label(c,'Red = latitude line',10,H-32,'#c9302c',12);label(c,'Green = geodesic',10,H-14,'#13733a',12);stamp(c,W,ST)}
+ label(c,'빨강 = 위도선',10,H-32,'#c9302c',12);label(c,'Green = geodesic',10,H-14,'#13733a',12);stamp(c,W,ST)}
 $('la3').addEventListener('input',function(e){S3g.la=+e.target.value;S3g.touched=true;$('la3o').textContent=S3g.la+'°';calc3g()});
 ['y3','p3','r3'].forEach(function(i){$(i).addEventListener('input',calc3g)});
 dragYaw($('cv3g'),S3g);calc3g();
-
 
 /* ④ 쿼터니언 다이얼 */
 var S4={ax:'z',a:90,dy:0,touched:false,done:[false,false]};
@@ -1053,7 +1053,7 @@ var GL={'오일러각':['Euler angles (yaw, pitch, roll)','representation','a wa
 'Gimbal lock':['Gimbal lock','Key concept','When recording orientation with three angles, at pitch ±90° two rotation axes line up and one degree of freedom is lost. It\'s not the drone that broke, it\'s the coordinates.'],
 'angular velocity':['angular velocity ω','Basics','the speed and axis at which an object actually turns. The value a gyro sensor measures.'],
 'space of rotations':['space of rotations SO(3)','Key concept','the curved space gathering all 3D rotations. Distance between two orientations is measured in this space.'],
-'geodesic equation':['geodesic equation','Method','checks whether the visible change in numbers plus the correction (Γ) is 0. If it is 0, the path does not really turn, so it is a geodesic.'],
+'측지선 방정식':['측지선 방정식 (Geodesic equation)','Method','눈에 보이는 숫자 변화에 보정(Γ)을 더한 값이 0인지 보는 식. 0이면 진짜로는 안 꺾은 길, 곧 측지선.'],
 'slerp':['spherical linear interpolation (slerp)','Method','interpolation that connects two orientations by turning evenly around one axis along the geodesic in rotation space. Introduced to animation by Shoemake (1985).'],
 'quaternion':['quaternion q = (w, x, y, z)','representation','four numbers recording rotation by axis and half-angle. Length is 1, and there\'s no orientation that breaks.'],
 'double cover':['double cover','property','the property that unit quaternions q and −q represent the same orientation. A 360° turn gives −q, 720° gives q.'],
